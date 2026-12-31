@@ -17,6 +17,18 @@ export type Post = {
 /** Newest first. Add each week's post to the top of this list. */
 export const POSTS: Post[] = [
   {
+    slug: "what-do-investors-look-for",
+    title: "What do investors look for before taking a meeting? A guide for founders and fund managers",
+    description:
+      "What investors and LPs look for before agreeing to meet a founder raising $1M or more or an emerging fund manager, from fit and team to traction and a clear ask.",
+    seoDescription:
+      "What do investors look for before taking a meeting? Learn how fit, team, traction and your ask matter for founders raising $1M+ and emerging fund managers.",
+    date: "2026-12-31",
+    readingTime: "11 min read",
+    tag: "Guide",
+    modified: "2026-12-31",
+  },
+  {
     slug: "how-long-does-it-take-to-raise-a-seed-round",
     title: "How long does it take to raise a seed round? A timeline for a $1M+ round",
     description:
