@@ -17,6 +17,18 @@ export type Post = {
 /** Newest first. Add each week's post to the top of this list. */
 export const POSTS: Post[] = [
   {
+    slug: "how-many-investor-meetings-to-raise-a-round",
+    title: "How many investor meetings does it take to raise a round? A planning guide for $1M+",
+    description:
+      "How founders raising $1M or more and emerging fund managers can estimate the investor meetings they need, track progress and decide when to get help.",
+    seoDescription:
+      "How many investor meetings does it take to raise a round? See how founders raising $1M+ and fund managers can plan, track and assess investor meetings.",
+    date: "2027-01-01",
+    readingTime: "10 min read",
+    tag: "Guide",
+    modified: "2027-01-01",
+  },
+  {
     slug: "how-long-does-it-take-to-raise-a-seed-round",
     title: "How long does it take to raise a seed round? A timeline for a $1M+ round",
     description:
