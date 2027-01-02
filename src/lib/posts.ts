@@ -17,6 +17,18 @@ export type Post = {
 /** Newest first. Add each week's post to the top of this list. */
 export const POSTS: Post[] = [
   {
+    slug: "placement-agent-vs-fundraising-consultant-vs-investor-introduction-firm",
+    title: "Placement agent vs. fundraising consultant vs. investor introduction firm: which fits a $1M+ raise",
+    description:
+      "How founders raising $1M or more and emerging fund managers can choose between a placement agent, a fundraising consultant, an investor introduction firm and raising on their own.",
+    seoDescription:
+      "Compare placement agents, fundraising consultants and investor introduction firms to decide which kind of help, if any, fits your $1M+ raise.",
+    date: "2027-01-02",
+    readingTime: "11 min read",
+    tag: "Guide",
+    modified: "2027-01-02",
+  },
+  {
     slug: "how-long-does-it-take-to-raise-a-seed-round",
     title: "How long does it take to raise a seed round? A timeline for a $1M+ round",
     description:
